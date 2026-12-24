@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Joytun Nessa Tonny, NLP researcher, Data Science at UIU. Research focus: recommend papers matched to each reader, explain why each paper was chosen, and verify every claim against its source.">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/banner-dark-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Joytun Nessa Tonny, NLP researcher, Data Science at UIU. My work makes language models check their claims against the source, with a footnote to HybridScholar, AACL-IJCNLP 2026. Beside it, a citation graph of three papers traces the face of a cat.">
 </picture>
 
 I am a data science student and undergraduate teaching assistant at United International University, Dhaka. My research is on making language models verifiable: recommending papers, explaining the recommendations, and checking generated claims against their sources.
