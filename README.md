@@ -20,6 +20,7 @@ I work on NLP and machine learning: recommendation, retrieval, and checking whet
 | Project | What it is |
 |---|---|
 | [Airline Satisfaction](https://github.com/joytun-tonny/Fly-High-with-FDS) | Predicts passenger satisfaction with 96% accuracy on 23,379 held-out passengers |
+| [Marketing Analytics Labs](https://github.com/joytun-tonny/Marketing-Analysis-Lab-Demo) | Five labs on synthetic data: funnels, basket analysis, churn, customer value and A/B testing |
 | [ML From Scratch](https://github.com/joytun-tonny/ML-From-Scratch) | Five classic algorithms in plain NumPy, each tested against scikit-learn |
 | [Dynamic Pricing](https://github.com/joytun-tonny/Dynamic-Pricing-Optimizer-for-Ride-Sharing-Platforms) | What drives Uber and Lyft fares in Boston, from 693,071 ride records, plus a pricing engine |
 | [TimeLense](https://github.com/joytun-tonny/TimeLense) | Interactive Streamlit app for exploring time-series data and tracing anomalies |
