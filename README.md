@@ -7,7 +7,6 @@
 
 I am a data science student and undergraduate teaching assistant at United International University, Dhaka. My research is on making language models verifiable: recommending papers, explaining the recommendations, and checking generated claims against their sources.
 
-**Open to:** remote research assistant roles in NLP and health NLP.
 
 [Website](http://joytunnessa.com) · [LinkedIn](https://www.linkedin.com/in/joytun-tonny/) · [ACL Anthology](https://aclanthology.org/people/joytun-nessa-tonny/) · [Email](mailto:jtonny2330121@bsds.uiu.ac.bd)
 
